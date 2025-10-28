@@ -1,0 +1,36 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE specific folders
+/.idea/
+/.vscode/
+/out/
+/target/
+/bin/
+
+# Mac and Windows specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp

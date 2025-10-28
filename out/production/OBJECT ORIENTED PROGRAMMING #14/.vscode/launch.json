@@ -1,0 +1,49 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "OOPS",
+            "request": "launch",
+            "mainClass": "OOPS",
+            "projectName": "Abstract_37b0d134"
+        },
+        {
+            "type": "java",
+            "name": "Problem1",
+            "request": "launch",
+            "mainClass": "Problem1",
+            "projectName": "Abstract_37b0d134"
+        },
+        {
+            "type": "java",
+            "name": "Problem2",
+            "request": "launch",
+            "mainClass": "Problem2",
+            "projectName": "Abstract_37b0d134"
+        },
+        {
+            "type": "java",
+            "name": "Statickeyword",
+            "request": "launch",
+            "mainClass": "Statickeyword",
+            "projectName": "Abstract_37b0d134"
+        },
+        {
+            "type": "java",
+            "name": "interfaces",
+            "request": "launch",
+            "mainClass": "interfaces",
+            "projectName": "Abstract_37b0d134"
+        }
+    ]
+}
